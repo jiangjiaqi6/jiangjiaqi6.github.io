@@ -1,0 +1,17 @@
+<ul class="paper-list">
+{% for paper in site.data.publications %}
+  <li id="{{ paper.key }}">
+    <div class="paper-venue">
+      {% if paper.program %}<a href="{{ paper.program }}" title="Accepted papers at {{ paper.label }}">{{ paper.label }}</a>{% else %}{{ paper.label }}{% endif %}
+    </div>
+    <div>
+      <a class="paper-title" href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a>
+      <div class="paper-authors">{% for person in paper.authors %}{% if person == site.author.name %}<strong>{{ person }}</strong>{% else %}{{ person }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
+      <div class="paper-source">
+        {% if paper.journal %}<em>{{ paper.journal }}</em> {{ paper.volume }}({{ paper.issue }}), {% if paper.article %}Article {{ paper.article }}{% else %}pp. {{ paper.pages | replace: "-", "–" }}{% endif %}, {{ paper.year }}.
+        {% else %}<em>{{ paper.booktitle }}</em>, pp. {{ paper.pages | replace: "-", "–" }}.{% endif %}
+      </div>
+    </div>
+  </li>
+{% endfor %}
+</ul>

@@ -399,3 +399,55 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+/* Publication lists on the homepage, publication index and CV. */
+.page__content .paper-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5em;
+
+  li {
+    display: grid;
+    grid-template-columns: 7.6em minmax(0, 1fr);
+    margin: 0;
+    padding: 1.05em 0;
+    border-bottom: 1px solid #e0e7ed;
+  }
+
+  li:first-child { padding-top: .45em; }
+  li:last-child { padding-bottom: 0; border: 0; }
+
+  .paper-venue {
+    color: #146557;
+    font-size: .8em;
+    font-weight: 700;
+    padding-top: .22em;
+    letter-spacing: .02em;
+    a { color: inherit; text-decoration: none; }
+  }
+
+  .paper-title {
+    display: block;
+    color: #164f78;
+    text-decoration: none;
+    line-height: 1.35;
+    font-weight: 650;
+    text-wrap: balance;
+  }
+
+  a:hover, a:focus { text-decoration: underline; }
+
+  .paper-authors, .paper-source {
+    margin-top: .32em;
+    font-size: .88em;
+    line-height: 1.45;
+  }
+
+  .paper-authors { text-wrap: pretty; }
+  .paper-source { color: #536472; font-size: .83em; }
+
+  @media (max-width: 680px) {
+    li { display: block; }
+    .paper-venue { padding: 0 0 .35em; }
+  }
+}

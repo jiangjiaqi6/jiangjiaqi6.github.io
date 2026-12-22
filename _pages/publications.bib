@@ -1,0 +1,19 @@
+---
+permalink: /publications.bib
+layout: null
+sitemap: false
+---
+{% for paper in site.data.publications %}@{% if paper.journal %}article{% else %}inproceedings{% endif %}{% raw %}{{% endraw %}{{ paper.key }},
+  author = { {{- paper.authors | join: " and " -}} },
+  title = {% raw %}{{{% endraw %}{{ paper.title }}{% raw %}}}{% endraw %},
+{% if paper.journal %}  journal = { {{- paper.journal -}} },
+  volume = { {{- paper.volume -}} },
+  number = { {{- paper.issue -}} },
+{% if paper.article %}  articleno = { {{- paper.article -}} },
+{% endif %}{% else %}  booktitle = { {{- paper.booktitle -}} },
+{% endif %}  pages = { {{- paper.pages | replace: "-", "--" -}} },
+  year = { {{- paper.year -}} },
+  doi = { {{- paper.doi -}} }
+}
+
+{% endfor %}

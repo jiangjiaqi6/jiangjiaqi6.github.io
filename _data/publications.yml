@@ -1,0 +1,42 @@
+# The conference edition can differ from the publication year of a journal issue.
+- key: Zhang2026Scaling
+  label: SIGMOD 2027
+  program: https://2027.sigmodconf.hosting.acm.org/sigmod_papers.shtml
+  title: Scaling Up Density Decomposition on Massive Graphs
+  authors: [Yalong Zhang, Rong-Hua Li, Qi Zhang, Jiaqi Jiang, Qiangqiang Dai, Guoren Wang]
+  journal: Proceedings of the ACM on Management of Data
+  volume: 4
+  issue: 4
+  article: 284
+  pages: 1-26
+  year: 2026
+  doi: 10.1145/3837122
+
+- key: Jiang2026Multilayer
+  label: ICDE 2026
+  title: Density Decomposition of Multilayer Graphs
+  authors: [Jiaqi Jiang, Rong-Hua Li, Yalong Zhang]
+  booktitle: 2026 IEEE 42nd International Conference on Data Engineering (ICDE)
+  pages: 2476-2488
+  year: 2026
+  doi: 10.1109/ICDE65706.2026.00185
+
+- key: Jiang2026Skyline
+  label: TKDE 2026
+  title: Pseudoarboricity-Based Skyline Important Community Search in Large Networks
+  authors: [Jiaqi Jiang, Rong-Hua Li, Longlong Lin, Yalong Zhang, Yue Zeng, Xiaowei Ye, Guoren Wang]
+  journal: IEEE Transactions on Knowledge and Data Engineering
+  volume: 38
+  issue: 2
+  pages: 1264-1279
+  year: 2026
+  doi: 10.1109/TKDE.2025.3631112
+
+- key: Jiang2024MaxTruss
+  label: ICDE 2024
+  title: I/O Efficient Max-Truss Computation in Large Static and Dynamic Graphs
+  authors: [Jiaqi Jiang, Qi Zhang, Rong-Hua Li, Qiangqiang Dai, Guoren Wang]
+  booktitle: 2024 IEEE 40th International Conference on Data Engineering (ICDE)
+  pages: 3217-3229
+  year: 2024
+  doi: 10.1109/ICDE60146.2024.00249

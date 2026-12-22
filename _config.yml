@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Jiaqi Jiang"
 title_separator          : "-"
 name                     : &name "Jiaqi Jiang"
-description              : &description "personal description"
+description              : &description "Jiaqi Jiang studies graph algorithms, agent memory, and data infrastructure."
 url                      : https://jiangjiaqi6.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "jiangjiaqi6/jiangjiaqi6.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Jiaqi Jiang"
   avatar           : "profile.png"
-  bio              : "Master at Beijing Institute of Technology"
+  bio              : "PhD student at Beijing Institute of Technology"
   location         : "China"
   employer         :
   pubmed           : 
@@ -102,8 +102,8 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : https://www.linkedin.com/in/%E4%BD%B3%E7%A5%BA-%E8%92%8B-95a374231/
-  orcid            : 
+  linkedin         : "%E4%BD%B3%E7%A5%BA-%E8%92%8B-95a374231/"
+  orcid            : "https://orcid.org/0009-0008-4365-916X"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
@@ -178,8 +178,9 @@ collections:
   teaching:
     output: true
     permalink: /:collection/:path/
+  # The original collection contains only template examples. Use _data/publications.yml.
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
     output: true
