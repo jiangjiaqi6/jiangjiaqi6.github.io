@@ -93,22 +93,26 @@
   }
 }
 
-/* Frame the portrait around the face while keeping the original photo intact. */
+/* Show the complete portrait at its natural proportions. */
 .author__portrait {
   display: block;
-  width: 100%;
-  max-width: 175px;
-  aspect-ratio: 1;
-  overflow: hidden;
-  border-radius: 50%;
+  width: 56px;
+
+  @include breakpoint($medium) {
+    width: 72px;
+  }
+
+  @include breakpoint($large) {
+    width: 100%;
+    max-width: 150px;
+  }
 
   img {
     display: block;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
     border: 0;
+    border-radius: 0;
     padding: 0;
-    transform: translateX(-17%) scale(1.5);
   }
 }
 
