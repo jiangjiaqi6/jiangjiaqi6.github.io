@@ -6,13 +6,17 @@ share: false
 comments: false
 ---
 
+## Website access logs
+
+I use visit statistics to understand which pages and papers readers find useful. When you open a page, my site automatically sends a request to a Cloudflare Worker. I record your IP address, the time, approximate country or region, page category, and a broad referral category such as Google Scholar or GitHub. I keep full IP addresses in the active database for seven days. The database excludes full referring URLs, search terms, and URL query strings.
+
+By default, clicks on paper titles contribute only to aggregate counts. If you explicitly turn on analytics or previously selected **Allow**, I also record the paper identifier with each click in the seven-day log.
+
 ## Your choice
 
-If you allow optional analytics, I use the results to understand which pages and papers readers find useful. Declining has no effect on what you can read. You can change your choice using **Analytics settings** in the footer. Your browser stores only this choice for analytics, with no tracking identifier. If Global Privacy Control or Do Not Track is enabled, the site skips these analytics automatically.
+Use **Turn off analytics** in the footer to stop future analytics requests in this browser. You can turn them back on there. I honor previous **Decline** choices, Global Privacy Control, and Do Not Track. If a browser privacy signal disables analytics, the site hides the toggle. Changing this setting does not affect access to the site or erase earlier records.
 
-## What I collect
-
-For each page view or paper link click you allow, a Cloudflare Worker receives the request. I store the time, IP address, approximate country or region, page category, and a broad referral category such as Google Scholar or GitHub. For a paper click I also record the paper identifier. The analytics database excludes full referring URLs, search terms, and URL query strings.
+Your browser stores your choice locally when you use the toggle. These analytics do not assign a tracking identifier. Clearing site data resets this browser preference.
 
 ## Access and retention
 
