@@ -22,9 +22,11 @@ I worked with Prof. [Weifeng Liu](https://scholar.google.com/citations?user=6WLO
 
 ## Awards and Fellowships
 
+- National Scholarship for Doctoral Students, 2026
+- Graduate Scholarship (Special Class), 2022 and 2024
+- National Scholarship for Undergraduate Students, 2018 and 2019 (1/121)
 - Beijing Outstanding Graduate (top 4%)
 - Outstanding Graduate in Computer Science and Technology, China University of Petroleum-Beijing (1/121)
-- National Scholarship, 2018 and 2019 (1/121)
 
 ## Teaching
 
