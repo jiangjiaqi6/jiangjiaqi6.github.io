@@ -93,6 +93,25 @@
   }
 }
 
+/* Frame the portrait around the face while keeping the original photo intact. */
+.author__portrait {
+  display: block;
+  width: 100%;
+  max-width: 175px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
+
+  img {
+    display: block;
+    height: 100%;
+    object-fit: cover;
+    border: 0;
+    padding: 0;
+    transform: translateX(-17%) scale(1.5);
+  }
+}
+
 .author__content {
   display: table-cell;
   vertical-align: top;
