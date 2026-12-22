@@ -1,39 +1,23 @@
 ---
 permalink: /terms/
-title: "Terms and Privacy Policy"
-modified: 2016-06-06
+title: "Privacy and analytics"
+modified: 2026-12-22
+share: false
+comments: false
 ---
 
-{% include base_path %}
-{% include toc %}
+## Your choice
 
-## Privacy Policy
+If you allow optional analytics, I use the results to understand which pages and papers readers find useful. Declining has no effect on what you can read. You can change your choice using **Analytics settings** in the footer. Your browser stores only this choice for analytics, with no tracking identifier. If Global Privacy Control or Do Not Track is enabled, the site skips these analytics automatically.
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+## What I collect
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+For each page view or paper link click you allow, a Cloudflare Worker receives the request. I store the time, IP address, approximate country or region, page category, and a broad referral category such as Google Scholar or GitHub. For a paper click I also record the paper identifier. The analytics database excludes full referring URLs, search terms, and URL query strings.
 
-### Log Files
+## Access and retention
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+Only I can sign in to the dashboard. The Cloudflare D1 database keeps detailed events for seven days, with expired rows cleared hourly. I keep regional, page, referral, and paper totals for 30 days and daily counts without IP addresses for longer-term trends. [Cloudflare's backup recovery window](https://developers.cloudflare.com/d1/reference/time-travel/) may extend beyond the deletion of a record from the active database.
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
+The site is hosted on [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages), which records IP addresses for security independently of this choice. External links and services follow their own privacy policies. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/) and [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for details.
 
-All of this information is not linked to anything that is personally identifiable.
-
-### Cookies and Web Beacons
-
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](http://disqus.com) the next time you leave a comment.
-
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
-
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
-
-#### Google Analytics
-
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](http://www.google.com/analytics/learn/privacy.html).
+For questions about this site, contact [Jiaqi Jiang](https://github.com/jiangjiaqi6).
